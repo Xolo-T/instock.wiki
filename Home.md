@@ -1,55 +1,46 @@
 # InStock 
 
-### Instock
-InStock is a web app that lets users see whether their local store has certain product(s) in stock.
+## Overview
 
+InStock is a web application (for now) that lets users determine whether their local stores have certain items in stock. The problem this app seeks to address is that many small stores do not have sophisticated POI systems that allow customers to see their stock remotely. Instead, customers must physically visit the store to see if what they want is in stock. InStock remedies by crowdsourcing data: if a certain number of users submit reports that a given store has an item in stock, a badge will appear on top of that store' location on a map visible to all users. While this isn't a 100% guarantee that a store has the item, it's a pretty good indicator.
 
-## Background and Overview
+## Technologies
 
-Sometimes delivery is less convenient than just picking something up. Why would you pay for delivery from a store which is two blocks away? 
+InStock is built with the MERN stack (MongoDB, Express, React and Node.js). Maps are handled with the Google Maps Javascript API.
 
-Basic idea is an app that lets users check whether stores close to them have particular products in stock. The minimum viable product checks for just one product — in this case TP. 
+## MVPs:
+* User authentication - users can sign up, log in and log out. Signing up/logging in requires a unique email and strong password.
+* Stores - users can submit reports that stores are in-stock. Reports enter both frontend state and the database on the backend.
+* Stock Map 1 - users can view a map with badges indicating stores in stock
+* Stock Map 2 - users can add reports from the frontend and see the map update in response
+* Search - users can enter a physical address and re-center the map on said address
+* Advanced features: real-time map updating via WebSockets, search by recency
 
+## Group Members
+* TPM/Flex - Jared Kaneshiro
+* Frontend - Taylor Wofford
+* Backend - Solomon Manyaga
+* Google Maps API Integration - Ben Hsieh
 
+## Timeline
 
+### Day 1 (4/20/2020)
+* Jared - wireframes
+* Taylor - create frontend state shape and design splash page
+* Solomon - set up backend and write user auth
+* Ben - create Google Maps proof of concept
 
-Users can tell us whether a product is in stock or not. Store owners will be “verified” users - their ratings will be more noticeable than non-verified users’.
+### Day 2 (4/21/2020)
+* Jared - write tests, control workflow
+* Taylor - create React/Redux frontend files
+* Solomon - create controllers
+* Ben - reports from maps (?)
 
-Search: by store name, product and location.
+### Day 3 (4/22/2020)
+* All - test frontend/backend integration, display, usability
 
+### Day 4 (4/23/2020)
+* Fix bugs, work on advanced features
 
-Technologies: AWS for images of products, MERN, google maps api to search stores on the map, some graph library possibly.
-
-### MVPs:
-* User Auth
-* Stores/Products
-* Map that displays stores
-* Users can add reports of items in stock on the map
-* Search by location
-****Bonus:
-* Realtime tp update
-* Search by recency
-
-# Group Members & Work Breakdown
-**Jared Kaneshiro, Taylor Wofford, Ben Hsieh, Solomon Manyaga**
-
-### Day 1
-* Designing the frontend state-shape and splash page - Taylor
-* Models, Validations & User Auth - Solomon
-* Google maps proof of concept - Ben
-* Wireframes - Jared
-
-### Day 2
-* front end stores and reports - Taylor
-* Controllers - Solomon
-* Reports from maps - Ben
-* Traffic controller, manual tests- Jared
-
-### Day 3
-* testing frontend and backend functionality - Everybody
-* Investigate next steps - Everybody
-
-### Day 4
-* tbd
-### Day 5
-* tbd
+### Day 5 (4/24/2020)
+* Fix bugs, work on advanced features

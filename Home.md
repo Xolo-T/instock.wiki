@@ -11,6 +11,7 @@ InStock is built with the MERN stack (MongoDB, Express, React and Node.js). Maps
 ## MVPs:
 * User authentication - users can sign up, log in and log out. Signing up/logging in requires a unique email and strong password.
 * Stores - users can submit reports that stores are in-stock. Reports enter both frontend state and the database on the backend.
+* Reports - users can indicate a store has an item in stock. Other users can comment on that report.
 * Stock Map 1 - users can view a map with badges indicating stores in stock
 * Stock Map 2 - users can add reports from the frontend and see the map update in response
 * Search - users can enter a physical address and re-center the map on said address

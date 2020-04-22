@@ -43,7 +43,7 @@ InStock is built with the MERN stack (MongoDB, Express, React and Node.js). Maps
 * Taylor, Jared - deploy app to Heroku
 
 ### Day 3 (4/22/2020)
-* Jared - debugging, control workflow, update wiki
+* Jared - debugging, control workflow, update wiki, add google maps api key to heroku
 * Taylor, Solomon - debug auth and reports (backend -> frontend)
 * Taylor - CSS styling for splash page and auth
 * Solomon - report approvals backend
